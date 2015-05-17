@@ -84,8 +84,8 @@ var moduleName = (function (){
 
     //public functions:
     return {
-        init: init,
-        publicFunction: publicFunction,
+        init,
+        publicFunction,
     }
 
 })();
