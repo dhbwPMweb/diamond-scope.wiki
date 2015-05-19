@@ -18,6 +18,11 @@ IDs und Classes -> Kleinbuchstaben mit "-" verbunden:
 
 # Codestruktur (JavaScript)
 ### Allgemeines
+
+KEIN ```javascript
+location.reload();
+```
+
 **Eventhandler:**
 ```javascript
 $('#element').on('event', function (){
