@@ -19,7 +19,8 @@ IDs und Classes -> Kleinbuchstaben mit "-" verbunden:
 # Codestruktur (JavaScript)
 ### Allgemeines
 
-KEIN ```javascript
+KEIN 
+```javascript
 location.reload();
 ```
 
