@@ -5,8 +5,7 @@ Der Name ist **Diamond Scope** mit dem Untertitel **Master the project**.
 
 Der Name steht mit dem ersten Wort Diamond für die Symbolisierung verschiedener Milestones auf dem Weg eines Projektes. Scope hingegen steht für den uneingeschränkten Fokus, den ein Projektmanager während eines Projektes behalten muss.
 
-Die gewählte Schriftart für den Titel ist die Schrift *Lato*, die Schrift für den Untertitel ist *Dancing Script*
-. Beide Schriftarten sind von Google Fonts, also auch im Web zu verwenden.
+Die gewählte Schriftart für den Titel ist die Schrift *Lato*, die Schrift für den Untertitel ist *Dancing Script*. Beide Schriftarten sind von Google Fonts, also auch im Web zu verwenden.
 
 ## Das Logo
 
@@ -38,7 +37,24 @@ Anwendung Überschrift:
 
 ![Diamond Scope Überschrift](https://raw.githubusercontent.com/dhbwPMweb/diamond-scope/master/wiki/img/quzzeldull_logo_guide_headline.png)
 
-Anwendung linke obere Ecke:
-(später mit dem Horizontalen Logo, hier noch mit altem Logo dargestellt)
+Anwendung linke obere Ecke (später mit dem Horizontalen Logo, hier noch mit altem Logo dargestellt):
 
 ![Diamond Scope Ecke](https://raw.githubusercontent.com/dhbwPMweb/diamond-scope/master/wiki/img/quzzeldull_logo_guide_upper_left.png)
+
+## Schriftarten
+
+Die Schriftarten sind essentiell für den Wiedererkennungswert und dürfen nur wie folgt eingebunden werden.
+
+### Hauptschriftart
+
+*Lato* ist unsere Hauptschriftart. Sie wird **immer** in der Dicke *Hairline* und als *Kapitälchen* verwendet.
+
+### Nebenschriftart
+
+*Dancing Script* ist unsere Nebenschriftart. Sie wird in normaler Dicke verwendet.
+
+### Benutzung
+
+*Lato* sollte hauptsächlich benutzt werden. *Dancing Script* darf maximal als Untertitel eines mit *Lato* geschriebenen Titels fungieren und das auch nur in Ausnahmefällen.
+
+Die Benutzung von *Dancing Script* sollte zur Sicherheit immer mit dem Design Department abgestimmt sein.
