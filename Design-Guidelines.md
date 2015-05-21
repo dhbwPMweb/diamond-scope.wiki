@@ -1,0 +1,45 @@
+# Design Guidelines
+## Die Vision
+### Der Name
+
+Der Name ist "Diamond Scope" mit dem Untertitel "Master the project".
+
+Der Name steht mit dem ersten Wor Diamond für die Symbolisierung verschiedener Milestones auf dem Weg eines Projektes. Scope hingegen steht für den uneingeschränkten Fokus, den ein Projektmanager während eines Projektes behalten muss.
+
+Die gewählte Schriftart für den Titel ist die Schrift *Lato*, die Schrift für den Untertitel ist *Dancing Script
+. Beide Schriftarten sind von Google Fonts, also auch im Web zu verwenden.
+
+### Das Logo
+
+Das Logo steht in enger Verbindung zu unserem Quiztitel. Auf der linken Seite ist ein Diamant angedeutet, während auf der rechten Seite mit Hilfe des vereinfachten Glanzes die Wertigkeit des Produktes dargestellt wird. Somit wirkt das Logo sowohl minimalistisch als auch wertig.
+
+## Die Regeln (Dos and Don'ts)
+
+### Logo
+
+Das Logo darf nur wie folgt verwendet werden sollte als SVG eingebunden sein. Des weiteren muss es auf jeder Seite des Produktes zu sehen sein, entweder als zentrales Element der Karte, als Überschrift oder in der linken oberen Ecke der Karte. Das Logo darf keinesfalls in eine andere Ecke der Karte geschoben werden!
+
+Original Logo:
+
+![Diamond Scope Logo](https://raw.githubusercontent.com/dhbwPMweb/diamond-scope/master/wiki/img/quzzeldull_logo_text.png)
+
+Horizontale Alternative:
+
+![Diamond Scope Horizontal Logo](https://raw.githubusercontent.com/dhbwPMweb/diamond-scope/master/wiki/img/quzzeldull_logo_text_horizontal.png)
+
+Avatar Alternative (nur in absoluten Ausnahmen verwenden):
+
+![Diamond Scope Avatar Logo](https://raw.githubusercontent.com/dhbwPMweb/diamond-scope/master/wiki/img/quzzeldull_logo_text_avatar.png)
+
+Anwendung Zentriert:
+
+![Diamond Scope Zentriert](https://raw.githubusercontent.com/dhbwPMweb/diamond-scope/master/wiki/img/quzzeldull_logo_guide_center.png)
+
+Anwendung Überschrift:
+
+![Diamond Scope Überschrift](https://raw.githubusercontent.com/dhbwPMweb/diamond-scope/master/wiki/img/quzzeldull_logo_guide_headline.png)
+
+Anwendung linke obere Ecke:
+(später mit dem Horizontalen Logo, hier noch mit altem Logo dargestellt)
+
+![Diamond Scope Ecke](https://raw.githubusercontent.com/dhbwPMweb/diamond-scope/master/wiki/img/quzzeldull_logo_guide_upper_left.png)
