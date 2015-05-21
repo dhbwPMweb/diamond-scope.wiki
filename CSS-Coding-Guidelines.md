@@ -35,7 +35,8 @@ Bitte aufschachteln:
 }
 ```
 *Ausnahme!*
-Die border-Eigenschaft darf in Shorthand zusammengefasst werden (u.a. weil die Reihenfolge egal ist)
+Die border-Eigenschaft darf in Shorthand zusammengefasst werden. Reihenfolge: width color style.
+Beispiel:
 ```css
 .some-div {
     border: 1px #ff0000 solid;
