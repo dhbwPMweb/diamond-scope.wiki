@@ -5,7 +5,7 @@ Der Name ist **Diamond Scope** mit dem Untertitel **Master the project**.
 
 Der Name steht mit dem ersten Wort Diamond für die Symbolisierung verschiedener Milestones auf dem Weg eines Projektes. Scope hingegen steht für den uneingeschränkten Fokus, den ein Projektmanager während eines Projektes behalten muss.
 
-Die gewählte Schriftart für den Titel ist die Schrift *Lato*, die Schrift für den Untertitel ist *Dancing Script
+Die gewählte Schriftart für den Titel ist die Schrift *Lato*, die Schrift für den Untertitel ist *Dancing Script*
 . Beide Schriftarten sind von Google Fonts, also auch im Web zu verwenden.
 
 ## Das Logo
