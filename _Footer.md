@@ -1,1 +1,0 @@
-Copyright Web-Team Design Department 21.05.2015
