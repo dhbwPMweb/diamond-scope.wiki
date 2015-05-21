@@ -44,3 +44,19 @@ Die border-Eigenschaft darf in Shorthand zusammengefasst werden (u.a. weil die R
 
 ## Font Size
 Die Schriftgröße sollte wenn möglich in _em_ und nicht in _%_ oder _px_ angegeben werden.
+
+## !important
+!important sollte wenn möglich vermieden werden und nur in wirklich notwendigen Fällen verwendet werden.
+
+## Vendor Prefixes
+Bitte bei den nötigen Eigenschaften die Vendor-Prefixes nicht vergessen! 
+Beispiel: Opacity
+```css
+.opacity{
+  /* IE filter extension */
+  filter: progid:DXImageTransform.Microsoft.Alpha(opacity=60);
+  width:100%;                /* Required for IE filter */
+  -moz-opacity: 0.6;         /* Mozilla extension */
+  opacity: 0.6;              /* the correct CSS3 syntax */
+}
+```
