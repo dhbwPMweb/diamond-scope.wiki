@@ -58,3 +58,25 @@ Die Schriftarten sind essentiell für den Wiedererkennungswert und dürfen nur w
 *Lato* sollte hauptsächlich benutzt werden. *Dancing Script* darf maximal als Untertitel eines mit *Lato* geschriebenen Titels fungieren und das auch nur in Ausnahmefällen.
 
 Die Benutzung von *Dancing Script* sollte zur Sicherheit immer mit dem Design Department abgestimmt sein.
+
+## Generelle Aufteilung
+
+Sämtlicher Inhalt muss in die vorgegebene Kartenform platziert werden; Inhalt außerhalb dieser Karten darf nur in Absprache mit dem Design Department hinzugefügt werden.
+
+### Die Ecken
+
+Die linke untere Ecke **darf nicht** belegt werden.
+
+In der rechten oberen Ecke sollten längerfristige Informationen, wie beispielsweise die Kategorie der Frage und/oder der aktuelle Spieler stehen.
+
+Die rechte untere Ecke beziehungsweise der von dort ausgehende untere Rand sollte mit Zusatzinformationen belegt werden. Diese sollten ebenfalls längerfristig sein, dürfen aber auch interaktiv sein. Dort dürfen beispielsweise Joker platziert werden oder im Printbereich eine Kartenidentifikationsnummer.
+
+### Der zentrale Kartenbereich
+
+Der zentrale Kartenbereich sollte immer in der oberen Hälfte aus einer Überschrift oder dem Logo bestehen und in der unteren Hälfte sollten sich Interaktionsmöglichkeiten befinden. So kann zum Beispiel im Startbildschirm der Webapplikation oben das Logo als Überschrift platziert werden und darunter Buttons zum Starten des Spiels oder für weitere Optionen. Eine weitere Anwendungsmöglichkeit wäre die Überschrift für eine Frage zu verwenden und den Interaktionsbereich als vier Antworten zu gestalten.
+
+## Sonstiges
+
+### Buttons
+
+Buttons beziehungsweise Auswahlmöglichkeiten **müssen immer** als abgerundete unausgefüllte Rechtecke dargestellt werden. Highlighting selbiger darf nur durch ein Leuchten (einen Glow) des Randes und des Textes dargestellt werden.
