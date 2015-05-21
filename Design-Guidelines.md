@@ -1,23 +1,22 @@
-# Design Guidelines
-## Die Vision
-### Der Name
+# Die Vision
+## Der Name
 
-Der Name ist "Diamond Scope" mit dem Untertitel "Master the project".
+Der Name ist **Diamond Scope** mit dem Untertitel **Master the project**.
 
-Der Name steht mit dem ersten Wor Diamond für die Symbolisierung verschiedener Milestones auf dem Weg eines Projektes. Scope hingegen steht für den uneingeschränkten Fokus, den ein Projektmanager während eines Projektes behalten muss.
+Der Name steht mit dem ersten Wort Diamond für die Symbolisierung verschiedener Milestones auf dem Weg eines Projektes. Scope hingegen steht für den uneingeschränkten Fokus, den ein Projektmanager während eines Projektes behalten muss.
 
 Die gewählte Schriftart für den Titel ist die Schrift *Lato*, die Schrift für den Untertitel ist *Dancing Script
 . Beide Schriftarten sind von Google Fonts, also auch im Web zu verwenden.
 
-### Das Logo
+## Das Logo
 
 Das Logo steht in enger Verbindung zu unserem Quiztitel. Auf der linken Seite ist ein Diamant angedeutet, während auf der rechten Seite mit Hilfe des vereinfachten Glanzes die Wertigkeit des Produktes dargestellt wird. Somit wirkt das Logo sowohl minimalistisch als auch wertig.
 
-## Die Regeln (Dos and Don'ts)
+# Die Regeln (Dos and Don'ts)
 
-### Logo
+## Logo
 
-Das Logo darf nur wie folgt verwendet werden sollte als SVG eingebunden sein. Des weiteren muss es auf jeder Seite des Produktes zu sehen sein, entweder als zentrales Element der Karte, als Überschrift oder in der linken oberen Ecke der Karte. Das Logo darf keinesfalls in eine andere Ecke der Karte geschoben werden!
+Das Logo darf nur wie folgt verwendet werden und sollte als SVG eingebunden sein. Des Weiteren muss es auf jeder Seite des Produktes zu sehen sein, entweder als zentrales Element der Karte, als Überschrift oder in der linken oberen Ecke der Karte. Das Logo darf keinesfalls in eine andere Ecke der Karte geschoben werden!
 
 Original Logo:
 
