@@ -3,7 +3,7 @@
 ## Allgemeines
 
 - Spieleranzahl (max): 5
-- Rundenanzahl (max): ?
+- Rundenanzahl (max): 10
 - Fragen pro Runde (max): 15
 
 ## Schwierigkeitsgrade
