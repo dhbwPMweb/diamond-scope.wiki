@@ -15,21 +15,6 @@
 |2|difficulty.hard|
 |3|difficulty.extreme|
 
-## Interface Elemente
-
-|ID|Beschreibung|
-|-----|-------|
-|$startBtn|Startschaltfläche|
-|$settingsBtn|Einstellungsschaltfäche|
-|$questionCnt|Frage Nr (im Spiel, rechts Oben)|
-|$playerID|Spieler Name (o.ä., im Spiel, rechts Oben)|
-|$question|Frage div (oderso)|
-|$answer.a|Antwort A div (oderso)|
-|$answer.b|Antwort B div (oderso)|
-|$answer.c|Antwort C div (oderso)|
-|$answer.d|Antwort D div (oderso)|
-|$joker.fifty|1 aus 2 Joker Schaltfläche|
-|$joker.audience|Publikums Joker Schaltfläche|
 
 ***
 # Klassen
