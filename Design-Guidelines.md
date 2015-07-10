@@ -47,7 +47,7 @@ Die Schriftarten sind essentiell für den Wiedererkennungswert und dürfen nur w
 
 ### Hauptschriftart
 
-*Lato* ist unsere Hauptschriftart. Sie wird **immer** in der Dicke *Hairline* und als *Kapitälchen* verwendet. Die einzige Ausnahme hiervon stellen Präsentationen da, in welchen *Lato* in *Thin* verwendet werden darf.
+*Lato* ist unsere Hauptschriftart. Sie wird **immer** in der Dicke *Hairline* und als *Kapitälchen* verwendet. Die einzige Ausnahme hiervon stellen Präsentationen da, in welchen *Lato* in *Light* verwendet werden darf.
 
 ### Nebenschriftart
 
