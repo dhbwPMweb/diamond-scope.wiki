@@ -6,16 +6,6 @@
 - Rundenanzahl (max): 10
 - Fragen pro Runde (max): 15
 
-## Schwierigkeitsgrade
-
-|Index|im Code|
-|-----|-------|
-|0|difficulty.low|
-|1|difficulty.intermediate|
-|2|difficulty.hard|
-|3|difficulty.extreme|
-
-
 ***
 # Klassen
 
